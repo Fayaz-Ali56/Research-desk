@@ -1,4 +1,5 @@
 # Research desk
+<img width="949" height="439" alt="image" src="https://github.com/user-attachments/assets/c3093782-4128-4e04-a14a-12fe29048d68" />
 
 A private AI research assistant for physics students and researchers. It runs
 on your own computer: your conversations and your papers stay on your machine.
